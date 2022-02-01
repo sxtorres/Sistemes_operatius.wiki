@@ -95,3 +95,5 @@ Si l'avaluació posa de manifest que la utilització pels treballadors d'equips 
 I a l’article 3 secció 4 s’estableix que als convenis col·lectius podrà acordar-se la periodicitat, durada i condicions d'organització dels canvis d'activitat i pauses a què es refereix l'apartat anterior.
 
 Fuente: https://www.boe.es/buscar/doc.php?id=BOE-A-1997-8671
+
+* Haremos una exposición sobre unos riesgos que hay en unas fichas que ha repartido:
