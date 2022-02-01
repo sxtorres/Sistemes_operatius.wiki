@@ -2,19 +2,19 @@
 
                      - UE (Directives i Reglaments)
 
-              - Cosntitució espanyola
+                     - Cosntitució espanyola (1978)
 
-              (Tractats internacionals)
-           - Lleis (orgàniques i ordinàries)
-                (Real decreto ley)              
+                        (Tractats internacionals)
+                     - Lleis (orgàniques i ordinàries(ET))
+                        (Real decreto ley)              
 
-                  - Reial Decrets 
-                   - Reglaments          
+                         - Reial Decrets 
+                         - Reglaments          
                                          
                                   
-                - Convenis col·lectius                        
+                       - Convenis col·lectius                        
                
-                - Contracte de treball
+                       - Contracte de treball
  
                     - Costum
 
@@ -52,4 +52,46 @@ Crea tratados o convenios
 
 * La OMS define "Salud" como el bienestar físico, mental y social.
 
-* 
+* 1954- Reglamento General del Mutualismo Laboral. Que regula les diferents prestacions, com ara assistència social, acció formativa,... la cotització es repartia entre empresaris/àries i treballadors/res.
+
+* 1956- Mitjançant Decret es regulen els Servicios Médicos de Empresa. Que tenien com a missió principal realitzar tasques de protecció fent front a riscos genèrics i específics del treball a realitzar amb la finalitat de conservar i millorar l’estat de salut del personal treballador. Aquesta obligació només requeia en empreses amb una plantilla de més de mil treballadors/es. (para empresas de más de 1000 trabajadores).
+
+* 1963 - Ley sobre Bases de la Seguridad Social. El sistema de cobertura s’amplia a la totalitat de la població.
+
+* A inicis dels anys 70 es crea el Plan Nacional de Higiene y Seguridad en el Trabajo, que és l’antecedent de l’actual organisme de l’ Instituto Nacional de Seguridad e Higiene en el Trabajo.  
+
+* 1974- Ley General de Seguridad Social, reconeix la Higiene i la Seguretat del treball com un servei social que havia de prestar la Seguretat Social.
+
+* Fins a 1975 Es van creant els  Institutos Territoriales de Higiene y Seguridad del Trabajo i els Consejos Provinciales de Higiene y Seguridad del Trabajo que actuaven sota la direcció del Delegado Provincial de Trabajo. 
+
+* SIGUE MIRANDO EL WORD, ME ESTÁ DANDO UN ANEURISMA.
+
+
+...
+
+* ¿Por qué se llama Estatut dels treballadors i no llei? Porque es muy importante.
+
+* L'estat dels treballadors només refrena uns mínims, el conveni t'ho igual o ho millora.
+
+* LPRL 1995
+
+...
+
+QUESTIONS  PEL QUE FA ALS EQUIPS DE VISUALITZACIÓ DE DADES
+
+    1- Les calculadores, caixes registradores i aquells equips que tinguin un petit dispositiu de visualització de dades es consideren equips de visualització de dades pel que fa a aquesta normativa?
+No, l’article 1 secció 3/e exclou caixes registradores com a equips de visualització de dades.
+    2-  Als efectes d’aquest normativa es considera treballador/a una persona que dedica un 5% del seu horari a utilitzar un equip amb pantalla de visualització de dades?
+       
+No, l’article 2 secció c defineix el treballador com el que habitualment  i durant una part rellevant del seu treball utilitzi un equip amb pantalla de visualització de dades .
+
+    3-  Què ha de fer l’empresari/ària si de  l’avaluació dels riscos per la seguretat i salut dels treballadors/es veu que la utilització de les pantalles de visualització de dades pot suposar un risc per la seguretat dels seus treballadors/es?  Els convenis col·lectius tenen alguna cosa a dir pel que fa a la seguretat i salut dels treballadors/es que  treballen d’informàtics?
+
+
+
+
+A l’article 3 secció 3 s’estableix:
+Si l'avaluació posa de manifest que la utilització pels treballadors d'equips amb pantalles de visualització suposa o pot suposar un risc per a la seva seguretat o salut, l'empresari adoptarà les mesures tècniques o organitzatives necessàries per a eliminar o reduir el risc al mínim possible. En particular, haurà de reduir la durada màxima del treball continuat en pantalla, organitzant l'activitat diària de manera que aquesta tasca s'alterni amb unes altres o establint les pauses necessàries quan l'alternança de tasques no sigui possible o no basti per a disminuir el risc prou.
+I a l’article 3 secció 4 s’estableix que als convenis col·lectius podrà acordar-se la periodicitat, durada i condicions d'organització dels canvis d'activitat i pauses a què es refereix l'apartat anterior.
+
+Fuente: https://www.boe.es/buscar/doc.php?id=BOE-A-1997-8671
