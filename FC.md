@@ -221,6 +221,7 @@ Fatiga laboral: disminució de la capacitat física i mental deguda a la falta d
 Insatisfacció laboral: Estat de desinterès, rebuig per l’activitat que es realitza, pèrdua de motivació.
 
 Estrès: desequilibri entre les demandes professionals i la percepció de la capacitat pròpia per dur-les a terme.
+Te piden más de lo que uno cree que puede hacer.
 
 Mobbing laboral: tracte vexatori i desqualificador envers una persona treballadora amb la finalitat de desestabilitzar-la psíquicament.
 
