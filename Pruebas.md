@@ -27,7 +27,7 @@ function qfield
 %Situada una carga problema en el punt (1,1) i tres cargues donades: Q1 de 1C en el punt (0,0), Q2 de 2 C en el punt (1,0) i Q3 de 3C en el punt (1,1), troba el modul del camp, les components de la força electrica, el seu modul, l'energia potencial i el potencial.
 %RESOLUCIO Matlab
 
-%En quin camp volds treballar? (Fica 1 si vols electric, o fica 2 si vols gravitatori)1
+%En quin camp vols treballar? (Fica 1 si vols electric, o fica 2 si vols gravitatori)1
 %a =
 %     1
 %Quin es el valor de la Carrega problema "Qp"?(si vols calcular camp i/o voltatge, no incloguis aquest punt al recompte i dona-li de valor 1 C)1
