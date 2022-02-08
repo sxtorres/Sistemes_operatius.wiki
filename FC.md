@@ -97,3 +97,175 @@ I a l’article 3 secció 4 s’estableix que als convenis col·lectius podrà a
 Fuente: https://www.boe.es/buscar/doc.php?id=BOE-A-1997-8671
 
 * Haremos una exposición sobre unos riesgos que hay en unas fichas que ha repartido:
+
+* 08/02
+
+* Constitució Espanyola  art.40.2- Obliga els poders públics a desenvolupar i fomentar una política de protecció i de seguretat en el treball.
+
+Estatut dels Treballadors art. 19.1 Esmenta el dret a la seguretat en el treball.
+
+Llei de Prevenció de Riscos Laborals (LPRL), de 1995. És la principal norma a l'estat que regula la seguretat en les condicions de treball, i ve desenvolupada pel Reglament dels Serveis de Prevenció.
+
+Responem les següents qüestions:
+
+1.- A quins col·lectius  s'aplica  la LPRL?
+
+- A treballadores i treballadors  per compte aliena.
+
+- Personal civil de les administracions públiques.
+
+- Treballadores i treballadors autònomes.
+
+- Sòcies i socis de cooperatives l’aportació dels quals consisteixi en la  prestació del seu treball personal.
+
+ 
+
+ 
+
+2.- A qui no s'aplica?
+
+- Policia
+
+-Protecció civil
+
+- Forces armades i activitats militars de la guàrdia civil
+
+- Relació laboral especial, de les treballadores i treballadors de la llar.
+
+ 
+
+Treball i salut:
+
+La OMS defineix el terme "salut"? Com un estat complet de benestar físic, psíquic i social.
+
+El treball influeix en la salut:
+
+Positivament: Sentirse realizado y útil, mejora física dependiendo del trabajo.
+ 
+Negativament: Estrés, ansiedad, depresión, incapacidades físicas.
+
+i la salut influeix en el treball:
+
+Positivament: Buen humor, trabajo bien hecho, buen ambiente de trabajo.
+
+Negativament: Si soy asmático y trabajo en un taller de carpintería tendrán que adaptarme la wea o acabaré reventado. 
+
+El risc laboral ve definit per l'art. 4.2 de la LPRL com :
+
+La possibilitat que un treballador pateixi un determinat dany (materialització del risc) derivat del treball que realitza.
+
+Los autónomos pueden pagar un plus para que se les aplique una indemnización o no pagarlo.
+
+Factor de risc  és:
+
+Tot objecte, substància, forma d'energia o característica de l'organització que pot contribuir a provocar un accident de treball, agreujar-ne les conseqüències o produir, ni que sigui a llarg termini, danys en la salut de les treballadores i treballadores, que és quan parlaríem de possibles malalties professionals.
+
+Els danys laborals es concreten en :
+
+ACCIDENTS DE TREBALL (AT)
+
+Tot succés fora del normal, sobtat i imprevisible, que interromp el desenvolupament normal del treball i que pot ocasionar lesions en les persones i danys en les coses.
+
+La Llei General de la Seguretat Social, art. 115 defineix accident de treball com a “Tota lesió corporal que el treballador pateixi amb motiu o com a conseqüència del treball que executi per compte aliena”.
+
+S’equiparen a l’accident de treball les següents situacions:
+
+    L’accident in itinere.
+    Els accidents que pateixin els representants dels treballadors en l’exercici de les seves funcions.
+    Els accidents patits pel treballador/a fora del seu lloc habitual de treball quan el canvi es degui al poder de direcció de l’empresari/ària, o a l’actuació espontània del treballador/a quan redundi en benefici de l’empresa.
+    En actes de salvament relacionats amb el treball.
+    Les malalties no considerades professionals però que són contretes com a conseqüència del treball.
+
+ 
+
+Es presumeix, llevat de prova en contrari , que totes les lesions que es pateixen en el temps i en el lloc de treball són AT.
+
+No es considera accident de treball :
+
+el que succeeixi per dol (engany, frau o simulació) o per imprudència temerària del treballador/a ( com ara desobeir instruccions, normes, ... de forma voluntària i conscient) ni els accidents deguts a una força major aliena al treball (ex. Una guerra).
+
+ 
+
+Accident Blanc o incident:
+
+És aquell que no produeix lesions, i que pot produir o no danys materials.  Des del punt de vista preventiu també han de ser controlats.
+
+ 
+
+MALALTIA PROFESSIONAL (MP)
+
+El deteriorament gradual de la salut de les persones que treballen per sobreexposició reiterada a situacions insalubres produïdes en el treball, el medi ambient en el treball o la manera en què aquest es desenvolupa.
+
+El RD 1299/2006 classifica les malalties reconegudes com a professionals en 6 grups
+
+Grup 1 MP causades per agents químics              Grup 2 MP causades per agents físics
+
+Grup 3 MP causades per agents biològics      Grup 6 MP causades per agents cancerígens
+
+Des del punt de vista legal, La llei de la Seguretat Social només reconeix una malaltia com a professional si compleix els següents requisits:
+
+-          Ha d’estar recollida en el llistat del RD 1299/2006.
+
+-          La malaltia ha d’estar provocada per l’acció dels elements o substàncies recollides al RD 1299/2006
+
+-          El motiu de contraure aquesta malaltia ha de ser la realització d’alguna de les activitats llistades al RD 1299/2006.
+
+Ex:  Dins el grup 1. Agent: sílice    Malaltia : silicosi   Principal activitat laboral: treballs en mines de sílice.
+
+MALALTIES DERIVADES DEL TREBALL:
+
+No es consideren malalties professionals des del punt de vista legal, però sí que s’han de tenir en compte des del punt de vista prevencionista.
+
+Fatiga laboral: disminució de la capacitat física i mental deguda a la falta de descans
+
+Insatisfacció laboral: Estat de desinterès, rebuig per l’activitat que es realitza, pèrdua de motivació.
+
+Estrès: desequilibri entre les demandes professionals i la percepció de la capacitat pròpia per dur-les a terme.
+
+Mobbing laboral: tracte vexatori i desqualificador envers una persona treballadora amb la finalitat de desestabilitzar-la psíquicament.
+
+Síndrome d’estar cremat o burnout: un tipus d’estrès perllongar, motivat per la sensació que l’esforç que es realitza en el treball no es veu compensat ni professionalment ni personal.
+
+Envelliment prematur: Fenomen inespecífic de desgast provocat per fatiga crònica acumulada que comporta l’avançament de l’envelliment (ex: cabells blanc)
+
+ 
+
+ 
+
+ 
+
+EXERCICI :
+
+Anem a fer una taula amb cinc columnes!
+
+1.- Factors de risc laboral:
+
+a)     Estructurals (passadissos, escales, instal·lacions,..)
+
+b)    Màquines, aparells, eines,..
+
+c)     Condicions mediambientals: 1)Agents físics 2)agents químics 3)agents biològics
+
+d)    psicofísics: ergonomia, maneig de càrregues, pantalles de visualització de dades,...
+
+e)     Psicosocials: organització, clima laboral,...
+
+f)      Circumstàncies personals del treballador o treballadora: edat, genètica, formació,    experiència,...
+
+2.- Riscos que generen:
+
+Caigudes al mateix/diferent nivell , relliscades, aixafaments, cops, rebuig a la prevenció, contacte elèctric, electrocucions, atrapades, xocs, humitat,  contusions, soroll, temperatura, projecció de partícules, boirina, vapors, il·luminació (enlluernament, dèficit d’il·luminació,..), gasos, pols, fum, bacteris, virus, falta de claror, fongs, moviments inadequats, absentisme, desinformació, moviments repetitius, treballs rutinaris, conducta negativa, actuacions temeràries, caiguda d’objectes, vibracions, esforços excessius, falta d’adaptació, projecció de partícules, incorrecte repartiment de tasques, rebuig al treball,...
+
+3.-Danys que produeixen:
+
+Agressivitat, tendinitis en canells i dits, peu d’atleta, traumatismes, amputacions, taquicàrdia, depressió, ansietat, hipotèrmia, ferides, hemorràgies, tuberculosi, lesions oculars, covid, insomni, lumbàlgies, deshidratació, cremades, abúlia (abandonament del compromís) falta de concentració i de memòria, ràbia, malalties musculoesquelètiques, dermatitis, arrítmia, mort.
+
+ 
+
+4.-Mesures de Prevenció (tracten d’evitar o minimitzar el risc):
+
+.....
+
+5.-Mesures de Protecció ( tracten d’evitar o minimitzar els danys:
+
+.....
