@@ -229,10 +229,8 @@ Síndrome d’estar cremat o burnout: un tipus d’estrès perllongar, motivat p
 Envelliment prematur: Fenomen inespecífic de desgast provocat per fatiga crònica acumulada que comporta l’avançament de l’envelliment (ex: cabells blanc)
 
  
-
- 
-
- 
+Malaltia Profesional: se genera paulatinamente a lo largo de un periodo de tiempo más  o menos largo.
+Accidente de Treball: se genera un daño de forma inmediata o prácticamente inmediata tras el accidente. 
 
 EXERCICI :
 
