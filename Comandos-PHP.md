@@ -43,5 +43,4 @@ echo "<br>";
 
 * gmdate(i);// te da el minuto que es en ese momento.
 * gmdate(s);//te da el segundo que es en ese momento.
-
-
+* gmadate("H:i:s");//te da la hora, minuto y segundo del servidor en ese momento.
