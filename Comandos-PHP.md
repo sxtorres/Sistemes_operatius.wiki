@@ -44,3 +44,5 @@ echo "<br>";
 * gmdate(i);// te da el minuto que es en ese momento.
 * gmdate(s);//te da el segundo que es en ese momento.
 * gmadate("H:i:s");//te da la hora, minuto y segundo del servidor en ese momento.
+*if(preg_match('/a/i',$valor)){//preg_match analiza si dentro de una variable hay un carácter en concreto.
+        $cA++;
