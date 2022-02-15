@@ -268,3 +268,7 @@ Agressivitat, tendinitis en canells i dits, peu d’atleta, traumatismes, amputa
 5.-Mesures de Protecció ( tracten d’evitar o minimitzar els danys:
 
 .....
+
+* 15/02
+
+* Examen, vamos a ver.
