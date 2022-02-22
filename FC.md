@@ -271,4 +271,30 @@ Agressivitat, tendinitis en canells i dits, peu d’atleta, traumatismes, amputa
 
 * 15/02
 
-* Examen, vamos a ver.
+* Examen, vamos a ver
+
+* 22/02
+
+* Apto, cool.
+
+* Exposición Maria: Energía sonora
+
+Agent físic? --> Efectes auditius(sordesa), extraauditus(fisiògics, psicològics)--> ^ritme cardíac/^agrevitat
+
+RD 286/2006
+
+dB máx. A (a lo largo de un tiempo)
+dB máx. C (en un instante)
+
+Medidas preventivas: controladores aerios, pilotos F1, carpinteros, músicos, gente que trabaja en discotecas.
+EPIS
+Vigliancia salud
+Programa
+Señalización
+Fuentes de ruido en oficina: exterior, las instalaciones, equipos de la oficina, personas.
+Tráfico? Ventanas
+Fotocopiadoras?
+
+* George: Pantallas de visualización
+
+* 
