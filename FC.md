@@ -297,4 +297,33 @@ Fotocopiadoras?
 
 * George: Pantallas de visualización
 
-* 
+* 01/03:
+
+* Carlos-> EPis
+
+* Guantes, máscaras, bastones para alejar a la gente, tela en los oídos...
+
+* Zancos de madera, cascos, etc...
+
+* Cualquier dispositov para evitar riesgos, complementario a la actividades de prevención de daños.
+(La bata de laboratorio no es un EPI)
+
+* Normas básicas de uso, la empresa debe proporcionar los EPIS adecuados, el más adecuado dependiendo del trabajo.
+
+* EPI charlas de uso por la empresa y normas anexas al EPI.
+
+* Quejarse en el caso de que no funcionen como deberían.
+
+* Varias normativas.
+
+* Varios tipos de Riesgos:
+
+3 tipos 
+
+Riesgos menores (no afectan la salud ni a mediano ni a corto plazo)
+Riesgos intermedios
+Riesgos graves (protege a peligro mortal)
+
+* EPIS en trabajo eléctrico p.e. 
+
+* Prácticas de uso de los EPIS.
