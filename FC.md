@@ -327,3 +327,59 @@ Riesgos graves (protege a peligro mortal)
 * EPIS en trabajo eléctrico p.e. 
 
 * Prácticas de uso de los EPIS.
+
+* 15/03:
+
+- Riesgos eléctricos:
+
+* Efectos electricidad con y sin paso de corriente:
+- Muerte por fibrilación ventricular (mas comun)
+- '' asfixia
+- Tetanizacion muscular
+- Quemaduras internas
+- Embolias por efecto eltrolítico en la sangre
+
+* Factores que influen en el efecto electrico:
+^amperaje->^grave
+- duracion del contacto eléctrico
+- resistencia electrica del cuerpo humano
+- recorrido por el cuerpo
+- potencia de la corriente
+
+* Tipología de riesgo:
+directo e indirecto:
+
+- directo: tocamos un cable en el que pasa la electricidad 
+
+- indirecto: algo que normalmente no está cargado eléctricamente
+
+* Medida de proteccio de contactos electricos:
+- alejamiento de las partes activas
+- interposición de los obstáculos
+- recubrimiento de partes activas
+
+* Sistemas de protección de clase:
+
+a) reducen el riesgo por síu mismos impidiendo el contacto entre masas y elementos conductores y haciendo que los contactos 
+no sean peligrosos (recubirmiento de plástico de los cables)
+
+b) diferencial y puesta a tierra
+
+A) doble aislamiento, separación y no sé qué más
+
+B) Diferencial y toma de tierra
+
+5 reglas de oro:
+
+1. abrir todas las fuentes de tensión
+2. bloqueo de los aparatos de corte
+3. reconocimiento de la ausencia de tensión
+4. poner tierra en el cortocircuito y en las posibles fuentes de tensión
+5. delimitar la zona de trabajo con señalización o con pantallas aislantes
+
+* Identifica els riscos
+* Treu els riscos que pots eliminar fàcilment
+* Fer un anàlsisi de les seves conseqüències.
+* Risc i freqüència.
+* Cada setmana, cada mes, etc.
+* Acció preventiva
