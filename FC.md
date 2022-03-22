@@ -383,3 +383,40 @@ B) Diferencial y toma de tierra
 * Risc i freqüència.
 * Cada setmana, cada mes, etc.
 * Acció preventiva
+
+* 22/03:
+
+* Inserció laboral, sensibilització mediambiental y en la igualtat de gènere.
+
+* Hoy vamos a hacer teoría y después, dinámicas.
+
+* Problemas de prodctividad y problemas de oportunidades 
+
+* Igualdad legal, igualdad real
+
+* Los poderes públicos deben promulgar leyes para que esta igualadad sea efectiva
+
+* Dos leyes importantes:
+
+Ley 39/1999 de Conciliación de la vida familiar y familiar
+Ley 1/2004 de medidas de protección integral contra la violencia de género -> fiscalias, sanitarios, forenses, recursos existenciales y económicos.
+Ley orgánica 3/2007 igualdad efectiva de mujeres y hombres (a raíz de tratados internacionales y conferencias mundiales, principio de transversalidad)
+Se crea el primer ministerio de igualdad.
+
+* Igualdad efectiva:
+
+Igualdad formal = sistemas legales de control
+Igualdad efectiva:
+
+Igualdad en el ámbito laboral:
+
+Feminización del sector III
+Segregación horizontal y vertical
+Categorías profesionales
+Techo de cristal
+
+* Obstáculos y barreras:
+Menor acceso a promoción profesional
+
+* Conciliación de la vida laboral y familiar:
+Las mujeres se quedan con los nenes.
