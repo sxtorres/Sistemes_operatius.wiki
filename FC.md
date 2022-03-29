@@ -420,3 +420,11 @@ Menor acceso a promoción profesional
 
 * Conciliación de la vida laboral y familiar:
 Las mujeres se quedan con los nenes.
+
+*29/03:
+
+Ventilación es importante
+
+* Movimientos repetitivos.
+
+* 
