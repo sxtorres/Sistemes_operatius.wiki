@@ -421,10 +421,27 @@ Menor acceso a promoción profesional
 * Conciliación de la vida laboral y familiar:
 Las mujeres se quedan con los nenes.
 
-*29/03:
+* 29/03:
 
 Ventilación es importante
 
 * Movimientos repetitivos.
 
-* 
+* 19/04:
+
+Comentamos un par de artículos impresos sobre el síndrome del burn-out y despido improcedente y weas por el estilo.
+
+- Normalizar los psicólogos.
+- La falta de personal es un problema a atajar, especialmente en el caso de verse incapaz de dar a vasto con la gente que debes trabajar y con el 
+añadido de que la empresa puede no indemnizarte si tu contrato no te cubre una baja.
+
+- Tecnoansiedad, tecnofobia, tecnoadicción y tecnofatiga.
+
+* Soluciones: un día de no-tecno-cosas.
+promoción de las relaciones personales
+tecnologías a las cosas necesarias
+horario
+organización del horario laboral
+no llevar cosas del trabajo a casa
+no hablar en casa del trabajo
+ir al psicólogo
