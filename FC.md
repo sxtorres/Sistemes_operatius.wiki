@@ -445,3 +445,7 @@ organización del horario laboral
 no llevar cosas del trabajo a casa
 no hablar en casa del trabajo
 ir al psicólogo
+
+* Incapacidad parcial, total, gran invalidez.
+* Con la baja se cobra más.
+* 
