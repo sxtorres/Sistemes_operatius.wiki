@@ -448,4 +448,22 @@ ir al psicólogo
 
 * Incapacidad parcial, total, gran invalidez.
 * Con la baja se cobra más.
-* 
+*
+
+* 03/05:
+
+EL ESTRÉS EN EL TRABAJO:
+
+Pueden hacer la prevención:
+- Si la empresa tiene menos de 10 trabajadores
+-Que no hacen algo peligroso
+- Trabaja y tiene formación
+
+Pero no pueden hacer la evaluacion de riesgos
+
+Es obligatorio que empresas que trabajen en un espacio cercano se pongan de acuerdo con el tema de la prevención.
+
+Delegat de prevenció
+
+
+DELEGATS DE PREVENCIÓ: 
