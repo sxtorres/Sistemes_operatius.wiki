@@ -97,3 +97,64 @@ I a l’article 3 secció 4 s’estableix que als convenis col·lectius podrà a
 Fuente: https://www.boe.es/buscar/doc.php?id=BOE-A-1997-8671
 
 * Haremos una exposición sobre unos riesgos que hay en unas fichas que ha repartido:
+
+
+* 09/05:
+
+* Tipus indica el protocol que hi ha a la capa superior (IP, el más habitual)
+
+* Trama de control que no se sol fer anar.
+
+* Les dades, 
+
+* Cp,`rpbació d'errrors.
+
+* Si el calculo de la comporbocació d'errors sale mal, esa trama se desacarta.
+
+* Adreça de capa 2, nomes serveix per comunica dispositius dintre d'una meateixa xarxa (a través de la seva MAC).)
+
+* Adreça de la trma, f´sicia MAC
+
+* Adreça lògica, Ip
+
+* La MAC està expresasda en hexadecimal.
+
+* Undígito exadecimal son 4 bits.
+
+* L'adrça MAC son 48 bits.
+
+* Los número en Hexadecimal:
+0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F.
+
+* En binario:
+
+Empiexo en 0, hazlo con la mano.
+
+* 1 byte son 8 bits.
+
+* Una dreça mac son 
+* Una trama té MAC origen i MAC destí.
+
+* Si aquella MAC no es la del ordinador, la descartarà.
+
+* El conmutador, interconnecta els pcs en una xarxa local.
+
+* El conmutador envia la trama a l'ordinador de la MAC .
+
+*El conmutador sap quines MAC hi ha a la xrxa. però aquestes MAC tenen un temps de vida.
+
+* Mode promiscu, llegeix les trames encara que no vagin per ell.
+
+* Tots els dispositus fan el mateix.
+
+* Hi ha trames que van a un PC concret, unidifusió
+
+* Trames especials (protocol ARP), de difusió (adreça especial que la escolten tots els pcs, FFFF)
+
+* Protocol ARP:
+
+* Funcions: traducció IP a MAC està guardada?
+
+* Quan no sap envia una trma especial FFFF (QUI TÉ AQUESTA IP?):
+Només contesta qui té aquella IP.
+Si la IP que busco está fora del meu segment, pregunto per la IP del router.
